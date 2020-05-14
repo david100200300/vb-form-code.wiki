@@ -1,3 +1,7 @@
+htrhrthrthrtht
+
+
+
 Public Class Form3
     Private Sub btnA_Click(sender As Object, e As EventArgs) Handles btnA.Click
         My.Computer.Audio.Play("F:\YR11\IT\VBtask4\music\gangnamstyle.wav")
@@ -50,3 +54,7 @@ Public Class Form3
         My.Computer.Audio.Stop()
     End Sub
 End Class
+
+
+
+dfkgmlkerglkjremlkrge
